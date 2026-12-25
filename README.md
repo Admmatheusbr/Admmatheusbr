@@ -63,7 +63,7 @@ A publicação contém documentação selecionada. Bancos reais, documentos priv
 
 **Tecnologias utilizadas:** Python, Django, SQLite, HTML/CSS, Git e integração Ollama. A escolha depende do problema e do ambiente.
 
-**Projetos, freelas e oportunidades profissionais alinhadas a processos, tecnologia e IA aplicada.**
+**Busco oportunidades em Porto Alegre/RS e remotas no Brasil, alinhadas a processos, dados, automação e IA aplicada.**
 
 **Contato profissional:** [duarte.poa01@gmail.com](mailto:duarte.poa01@gmail.com)  
 **GitHub:** [Admmatheusbr](https://github.com/Admmatheusbr)  
