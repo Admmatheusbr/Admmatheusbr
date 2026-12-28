@@ -28,6 +28,7 @@ Meu foco é entender o problema, definir uma entrega útil e demonstrar o que fu
 | [Memória e IA aplicada](cases/ia-aplicada.md) | Organizar conhecimento e selecionar registros por similaridade para apoiar consultas. | Projeto próprio; 6 testes aprovados com embeddings simulados em 02/10/2026. |
 | [Catálogo web de biblioteca](cases/biblioteca-virtual.md) | Organizar a apresentação de um acervo em catálogo web com páginas de detalhes. | Estudo acadêmico; revisão de código, execução ainda não revalidada. |
 | [Triagem local de inscrições CSV](cases/triagem-csv.md) | Separar registros prontos, inconsistentes e repetidos sem alterar os originais. | Protótipo próprio; dados sintéticos; evidência histórica dos cenários de carga, sem benchmark de produção. |
+| [Sementes de Imaginação](cases/sementes-de-imaginacao.md) | Produzir histórias infantis originais com roteiro, narração e direção visual assistidos por IA. | Projeto autoral; processo documentado; alcance e receita não apresentados como resultados comprovados. |
 
 Os cases incluem projetos próprios desenvolvidos com apoio de IA e estudos acadêmicos. O código e o exemplo sintético do organizador CSV estão em [projetos/triagem-csv-mdu](projetos/triagem-csv-mdu/README.md). As evidências se referem aos cenários descritos, sem atribuir resultados comerciais aos protótipos.
 
