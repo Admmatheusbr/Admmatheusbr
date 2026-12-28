@@ -85,23 +85,19 @@
       "sha256": "a8490a56cd9e0a4cef1f886f5be050537e11c82db675ee5210e7b4d5a061b441"
     },
     {
-      "path": "MXC launcher: backend_error: The target executable 'C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1221-1159-0_26.1221.1159.0_x64__3k8sg7r9htsxt\\dependencies\\native\\powershell\\pwsh.exe' appears to be a packaged (MSIX) app. Packaged apps cannot be launched inside a sandboxed container. Uninstall the packaged version and install an unpackaged build. (CreateProcessW(PROC_THREAD_ATTRIBUTE_SECURITY_ENVIRONMENT) failed: WIN32_ERROR(206) (working directory: C:\\Users\\Usuario\\Documents\\ChatGPT\\outlier ia (from process.cwd)))",
-      "bytes": null
-    },
-    {
-      "path": "portfolio.html",
-      "bytes": 12228,
-      "sha256": "07517b4e2c42efce0c6c308e7e0c666a0f14fc809ccdcd945e8467de45e8eae8"
-    },
-    {
-      "path": "README.md",
-      "bytes": 5145,
-      "sha256": "3cb630cb278b3a8f78b50ddc8f034a071d8e5e93f94f062ac0ba1dc3faffa214"
-    },
-    {
       "path": "VERIFICACAO.md",
       "bytes": 2107,
       "sha256": "fcafa138e690d7dba4952f3d1e8198cea965decb3c46ceabf3b13e56787fefaf"
     }
-  ]
+  ],
+  "trackedArtifacts": [
+    "README.md",
+    "portfolio.html",
+    "cases/triagem-csv.md",
+    "projetos/triagem-csv-mdu/README.md",
+    "projetos/triagem-csv-mdu/organizar.py",
+    "projetos/triagem-csv-mdu/exemplo-ficticio.csv",
+    "projetos/triagem-csv-mdu/test_organizar.py"
+  ],
+  "integrityNote": "The files array retains verified SHA-256 entries for unchanged documents. Added and updated artifacts are listed in trackedArtifacts; hashes for these files are not asserted by this manifest."
 }
