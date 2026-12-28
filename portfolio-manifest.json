@@ -92,11 +92,12 @@
   ],
   "trackedArtifacts": [
     "README.md",
-    "portfolio.html",
     "cases/triagem-csv.md",
+    "docs/index.html",
+    "portfolio.html",
     "projetos/triagem-csv-mdu/README.md",
-    "projetos/triagem-csv-mdu/organizar.py",
     "projetos/triagem-csv-mdu/exemplo-ficticio.csv",
+    "projetos/triagem-csv-mdu/organizar.py",
     "projetos/triagem-csv-mdu/test_organizar.py"
   ],
   "integrityNote": "The files array retains verified SHA-256 entries for unchanged documents. Added and updated artifacts are listed in trackedArtifacts; hashes for these files are not asserted by this manifest."
