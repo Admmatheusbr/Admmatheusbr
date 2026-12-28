@@ -1,0 +1,10 @@
+nome,email,oferta,status
+Pessoa Exemplo A,aluno-a@example.com,zouk,interesse
+Pessoa Exemplo A,ALUNO-A@example.com,ZOUK,contatado
+Pessoa Exemplo B,aluno-b@example.com,rota,interesse
+Pessoa Exemplo C,email-incompleto,zouk,interesse
+,aluno-d@example.com,zouk,interesse
+Pessoa Exemplo E,aluno-e@example.com,outra,interesse
+Pessoa Exemplo F,aluno-f@example.com,zouk,pago
+Pessoa Exemplo G,aluno-g@example.com,zouk,confirmado
+
